@@ -1,0 +1,201 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5F2ECB9D-F6AB-4D0F-AFDA-CD2FE3D144A1}|DeviceIntegration_TCP.csproj|D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\devices\\tcp\\cobas_pro_hl7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F2ECB9D-F6AB-4D0F-AFDA-CD2FE3D144A1}|DeviceIntegration_TCP.csproj|solutionrelative:devices\\tcp\\cobas_pro_hl7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F2ECB9D-F6AB-4D0F-AFDA-CD2FE3D144A1}|DeviceIntegration_TCP.csproj|d:\\prakash\\lal path labs\\location testing\\prakash_tcp\\serialport_control\\mifserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F2ECB9D-F6AB-4D0F-AFDA-CD2FE3D144A1}|DeviceIntegration_TCP.csproj|solutionrelative:serialport_control\\mifserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F2ECB9D-F6AB-4D0F-AFDA-CD2FE3D144A1}|DeviceIntegration_TCP.csproj|D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5F2ECB9D-F6AB-4D0F-AFDA-CD2FE3D144A1}|DeviceIntegration_TCP.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F2ECB9D-F6AB-4D0F-AFDA-CD2FE3D144A1}|DeviceIntegration_TCP.csproj|D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\commonclass\\dal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F2ECB9D-F6AB-4D0F-AFDA-CD2FE3D144A1}|DeviceIntegration_TCP.csproj|solutionrelative:commonclass\\dal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F2ECB9D-F6AB-4D0F-AFDA-CD2FE3D144A1}|DeviceIntegration_TCP.csproj|D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\commonclass\\clsmachineoutput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F2ECB9D-F6AB-4D0F-AFDA-CD2FE3D144A1}|DeviceIntegration_TCP.csproj|solutionrelative:commonclass\\clsmachineoutput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F2ECB9D-F6AB-4D0F-AFDA-CD2FE3D144A1}|DeviceIntegration_TCP.csproj|D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\frmhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F2ECB9D-F6AB-4D0F-AFDA-CD2FE3D144A1}|DeviceIntegration_TCP.csproj|solutionrelative:frmhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F2ECB9D-F6AB-4D0F-AFDA-CD2FE3D144A1}|DeviceIntegration_TCP.csproj|D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F2ECB9D-F6AB-4D0F-AFDA-CD2FE3D144A1}|DeviceIntegration_TCP.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F2ECB9D-F6AB-4D0F-AFDA-CD2FE3D144A1}|DeviceIntegration_TCP.csproj|D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\serialport_control\\dualportserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F2ECB9D-F6AB-4D0F-AFDA-CD2FE3D144A1}|DeviceIntegration_TCP.csproj|solutionrelative:serialport_control\\dualportserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|DeviceIntegration_TCP||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F2ECB9D-F6AB-4D0F-AFDA-CD2FE3D144A1}|DeviceIntegration_TCP.csproj|D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\devices\\tcp\\liftronic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F2ECB9D-F6AB-4D0F-AFDA-CD2FE3D144A1}|DeviceIntegration_TCP.csproj|solutionrelative:devices\\tcp\\liftronic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F2ECB9D-F6AB-4D0F-AFDA-CD2FE3D144A1}|DeviceIntegration_TCP.csproj|D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\frmhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5F2ECB9D-F6AB-4D0F-AFDA-CD2FE3D144A1}|DeviceIntegration_TCP.csproj|solutionrelative:frmhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MIFServer.cs",
+              "DocumentMoniker": "D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\SerialPort_Control\\MIFServer.cs",
+              "RelativeDocumentMoniker": "SerialPort_Control\\MIFServer.cs",
+              "ToolTip": "D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\SerialPort_Control\\MIFServer.cs",
+              "RelativeToolTip": "SerialPort_Control\\MIFServer.cs",
+              "ViewState": "AgIAAFsCAAAAAAAAAAAiwCsCAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:30:18.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-03T14:28:20.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FrmHome.cs [Design]",
+              "DocumentMoniker": "D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\FrmHome.cs",
+              "RelativeDocumentMoniker": "FrmHome.cs",
+              "ToolTip": "D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\FrmHome.cs [Design]",
+              "RelativeToolTip": "FrmHome.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:26:56.929Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmHome.cs",
+              "DocumentMoniker": "D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\FrmHome.cs",
+              "RelativeDocumentMoniker": "FrmHome.cs",
+              "ToolTip": "D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\FrmHome.cs",
+              "RelativeToolTip": "FrmHome.cs",
+              "ViewState": "AgIAALcBAAAAAAAAAAAAAMYBAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:26:58.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cobas_PRO_HL7.cs",
+              "DocumentMoniker": "D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\Devices\\TCP\\Cobas_PRO_HL7.cs",
+              "RelativeDocumentMoniker": "Devices\\TCP\\Cobas_PRO_HL7.cs",
+              "ToolTip": "D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\Devices\\TCP\\Cobas_PRO_HL7.cs*",
+              "RelativeToolTip": "Devices\\TCP\\Cobas_PRO_HL7.cs*",
+              "ViewState": "AgIAANQAAAAAAAAAAAAAAOkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T17:45:16.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DeviceIntegration_TCP",
+              "DocumentMoniker": "D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\DeviceIntegration_TCP.csproj",
+              "RelativeDocumentMoniker": "DeviceIntegration_TCP.csproj",
+              "ToolTip": "D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\DeviceIntegration_TCP.csproj",
+              "RelativeToolTip": "DeviceIntegration_TCP.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-03T11:29:45.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DualPortServer.cs",
+              "DocumentMoniker": "D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\SerialPort_Control\\DualPortServer.cs",
+              "RelativeDocumentMoniker": "SerialPort_Control\\DualPortServer.cs",
+              "ToolTip": "D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\SerialPort_Control\\DualPortServer.cs",
+              "RelativeToolTip": "SerialPort_Control\\DualPortServer.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAtwBUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:22:24.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DAL.cs",
+              "DocumentMoniker": "D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\CommonClass\\DAL.cs",
+              "RelativeDocumentMoniker": "CommonClass\\DAL.cs",
+              "ToolTip": "D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\CommonClass\\DAL.cs",
+              "RelativeToolTip": "CommonClass\\DAL.cs",
+              "ViewState": "AgIAAC0CAAAAAAAAAAAtwEECAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T05:41:45.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClsMachineoutput.cs",
+              "DocumentMoniker": "D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\CommonClass\\ClsMachineoutput.cs",
+              "RelativeDocumentMoniker": "CommonClass\\ClsMachineoutput.cs",
+              "ToolTip": "D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\CommonClass\\ClsMachineoutput.cs",
+              "RelativeToolTip": "CommonClass\\ClsMachineoutput.cs",
+              "ViewState": "AgIAAM8AAAAAAAAAAAD4v+YAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T09:45:33.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAUwBEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:30:18.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LIFTRONIC.cs",
+              "DocumentMoniker": "D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\Devices\\TCP\\LIFTRONIC.cs",
+              "RelativeDocumentMoniker": "Devices\\TCP\\LIFTRONIC.cs",
+              "ToolTip": "D:\\prakash\\Lal path Labs\\Location Testing\\Prakash_TCP\\Devices\\TCP\\LIFTRONIC.cs",
+              "RelativeToolTip": "Devices\\TCP\\LIFTRONIC.cs",
+              "ViewState": "AgIAAOwAAAAAAAAAAABRwO8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:30:18.771Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

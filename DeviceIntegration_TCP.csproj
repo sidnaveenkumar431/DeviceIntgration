@@ -1,0 +1,499 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{5F2ECB9D-F6AB-4D0F-AFDA-CD2FE3D144A1}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>DeviceIntegration</RootNamespace>
+    <AssemblyName>Device Integration</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ApplicationIcon>M3.ico</ApplicationIcon>
+    <StartupObject>
+    </StartupObject>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <DocumentationFile>
+    </DocumentationFile>
+    <PlatformTarget>x86</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x86</PlatformTarget>
+    <DocumentationFile>
+    </DocumentationFile>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="MySql.Data, Version=5.0.9.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.OracleClient" />
+    <Reference Include="System.Data.SQLite, Version=1.0.66.0, Culture=neutral, PublicKeyToken=db937bc2d44ff139, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\System.Data.SQLite.dll</HintPath>
+    </Reference>
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Management, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>c:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\System.Management.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.ServiceModel">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Web.Extensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Windows.Forms.DataVisualization, Version=3.5.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="A25_Bidirectional.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="A25_Bidirectional.Designer.cs">
+      <DependentUpon>A25_Bidirectional.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BatchUpload.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BatchUpload.Designer.cs">
+      <DependentUpon>BatchUpload.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Class1.cs" />
+    <Compile Include="ClassFile\ClsPassword.cs" />
+    <Compile Include="ClassFile\clsRegistry.cs" />
+    <Compile Include="ClassFile\Cryptography.cs" />
+    <Compile Include="ClassFile\DataSet.cs" />
+    <Compile Include="ClassFile\ResultType.cs" />
+    <Compile Include="CommonClass\ClsAutoUdateResults.cs" />
+    <Compile Include="CommonClass\ClsMachineoutput.cs" />
+    <Compile Include="CommonClass\DAL.cs" />
+    <Compile Include="Devices\BiDirectional\ErbaH560.cs" />
+    <Compile Include="Devices\TCP\ABBOTT_ALINITY.cs" />
+    <Compile Include="Devices\TCP\ABBOTT_ALINITY_CBC.cs" />
+    <Compile Include="Devices\TCP\ABBOTT_CELLDYN.cs" />
+    <Compile Include="Devices\TCP\ABL9.cs" />
+    <Compile Include="Devices\TCP\ABXMICROSES60.cs" />
+    <Compile Include="Devices\TCP\ACL_TOP_300_NEW.cs" />
+    <Compile Include="Devices\TCP\ALFA_SWELAB.cs" />
+    <Compile Include="Devices\TCP\AQT.cs" />
+    <Compile Include="Devices\TCP\ARKARY_AU4050.cs" />
+    <Compile Include="Devices\TCP\ARKARY_URINE_ASTM.cs" />
+    <Compile Include="Devices\TCP\BIOLIS30i.cs" />
+    <Compile Include="Devices\TCP\Celltac_G.cs" />
+    <Compile Include="Devices\TCP\CENTAUR_XPT.cs" />
+    <Compile Include="Devices\TCP\COBAS_6500.cs" />
+    <Compile Include="Devices\TCP\COBAS_B121.cs" />
+    <Compile Include="Devices\TCP\Cobas_PRO_HL7.cs" />
+    <Compile Include="Devices\TCP\DRICHEM_NX700.cs" />
+    <Compile Include="Devices\TCP\DXH500.cs" />
+    <Compile Include="Devices\TCP\ERBA_EM200.cs" />
+    <Compile Include="Devices\TCP\KONAI60.cs" />
+    <Compile Include="Devices\TCP\LIFTRONIC.cs" />
+    <Compile Include="Devices\TCP\MAGLUMI_1000.cs" />
+    <Compile Include="Devices\TCP\Mindray_BC_5380.cs" />
+    <Compile Include="Devices\TCP\Ortho_Vision.cs" />
+    <Compile Include="Devices\TCP\RESPONSE910.cs" />
+    <Compile Include="Devices\TCP\SELECTRAPROM.cs" />
+    <Compile Include="Devices\TCP\SYS200PRO.cs" />
+    <Compile Include="Devices\TCP\SYSMEXXN1000_TCP.cs" />
+    <Compile Include="Devices\TCP\SYSMEXXN350.cs" />
+    <Compile Include="Devices\TCP\Sysmex_Yumi_H500.cs" />
+    <Compile Include="Devices\TCP\THUNDERBOLT.cs" />
+    <Compile Include="Devices\TCP\Vitros5600_TCP.cs" />
+    <Compile Include="Devices\TCP\LABGEO.cs" />
+    <Compile Include="Devices\TCP\SYSMEXXN1000_TCP_SomeError.cs" />
+    <Compile Include="FrmTCPHome.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmTCPHome.Designer.cs">
+      <DependentUpon>FrmTCPHome.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Devices\Batch\VIDASPC.cs" />
+    <Compile Include="Devices\Batch\VITROS250.cs" />
+    <Compile Include="Devices\BiDirectional\ABBOTT.cs" />
+    <Compile Include="Devices\BiDirectional\ABBOTT_1000.cs" />
+    <Compile Include="Devices\BiDirectional\ACLElitePro.cs" />
+    <Compile Include="Devices\BiDirectional\AU480.cs" />
+    <Compile Include="Devices\BiDirectional\AU680.cs" />
+    <Compile Include="Devices\BiDirectional\BNPROSPEC.cs" />
+    <Compile Include="Devices\BiDirectional\ADVIA1800_32.cs" />
+    <Compile Include="Devices\BiDirectional\ABXPENTRA_XL200.cs" />
+    <Compile Include="Devices\BiDirectional\CELL_DYN_3200.cs" />
+    <Compile Include="Devices\BiDirectional\Copy of COBAS_INTEGRA_400_Plus.cs" />
+    <Compile Include="Devices\BiDirectional\DXC600.cs" />
+    <Compile Include="Devices\BiDirectional\DIRUICS_300_400.cs" />
+    <Compile Include="Devices\BiDirectional\EUROIMMUN.cs" />
+    <Compile Include="Devices\BiDirectional\GALLILEO_NEO.cs" />
+    <Compile Include="Devices\BiDirectional\SYSMEXXN1000.cs" />
+    <Compile Include="Devices\BiDirectional\SYSMEXXS800i.cs" />
+    <Compile Include="Devices\BiDirectional\SYSMEX_CA500.cs" />
+    <Compile Include="Devices\BiDirectional\SYSMEX_ClassB.cs" />
+    <Compile Include="Devices\BiDirectional\SYSMEX_UF1000i.cs" />
+    <Compile Include="Devices\TCP\BS380_HL7.cs" />
+    <Compile Include="Devices\UniDirectional\ABXPENTRA60.cs" />
+    <Compile Include="Devices\UniDirectional\AGAPPE.cs" />
+    <Compile Include="Devices\UniDirectional\ALIFAX_ESR.cs" />
+    <Compile Include="Devices\BiDirectional\PHADIA.cs" />
+    <Compile Include="Devices\UniDirectional\ALIFAX_URINE.cs" />
+    <Compile Include="Devices\BiDirectional\AU400.cs" />
+    <Compile Include="Devices\UniDirectional\CLINITEKSTATUS.cs" />
+    <Compile Include="Devices\UniDirectional\DIURI_DR7000D.cs" />
+    <Compile Include="Devices\UniDirectional\FUJI.cs" />
+    <Compile Include="Devices\UniDirectional\Genuine_BioSystem.cs" />
+    <Compile Include="Devices\UniDirectional\IMMULITE_1000.cs" />
+    <Compile Include="Devices\UniDirectional\MISPA.cs" />
+    <Compile Include="Devices\UniDirectional\RAPIDLAB348.cs" />
+    <Compile Include="Devices\UniDirectional\RESPONSE920.cs" />
+    <Compile Include="Devices\UniDirectional\SELECTRA_E.cs" />
+    <Compile Include="Devices\UniDirectional\STAGO_START.cs" />
+    <Compile Include="Devices\UniDirectional\SYSMEXCA50.cs" />
+    <Compile Include="Devices\UniDirectional\SYSMEX_KX21.cs" />
+    <Compile Include="Devices\UniDirectional\URODIP.cs" />
+    <Compile Include="Devices\UniDirectional\UROPLUS.cs" />
+    <Compile Include="Devices\UniDirectional\Uryxxon.cs" />
+    <Compile Include="FrmHome.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmHome.Designer.cs">
+      <DependentUpon>FrmHome.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmResultTypeDefinition.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmResultTypeDefinition.Designer.cs">
+      <DependentUpon>FrmResultTypeDefinition.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmServiceCheck.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmServiceCheck.Designer.cs">
+      <DependentUpon>FrmServiceCheck.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SerialPort_Control\DualPortServer.cs" />
+    <Compile Include="SerialPort_Control\MIFClient.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SerialPort_Control\MIFClient.designer.cs">
+      <DependentUpon>MIFClient.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SerialPort_Control\MIFServer.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SerialPort_Control\MIFServer.designer.cs">
+      <DependentUpon>MIFServer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SerialPort_Control\MIFTCPServer.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SerialPort_Control\MIFTCPServer.Designer.cs">
+      <DependentUpon>MIFTCPServer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Service References\GetTestDetails_WS\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="VidasPC_Bidirectional.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VidasPC_Bidirectional.Designer.cs">
+      <DependentUpon>VidasPC_Bidirectional.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Devices\BiDirectional\ACCESS2.cs" />
+    <Compile Include="Devices\BiDirectional\STA_COMPACT.cs" />
+    <Compile Include="Devices\BiDirectional\COBAS_C111.cs" />
+    <Compile Include="Devices\BiDirectional\COBAS_INTEGRA_400_Plus.cs" />
+    <Compile Include="Devices\BiDirectional\THROMBOLYZER.cs" />
+    <Compile Include="Devices\UniDirectional\URISYS_1100.cs" />
+    <Compile Include="QueryClass\QueryCalling.cs" />
+    <Compile Include="ConstVariable.cs" />
+    <Compile Include="Devices\Batch\Varient.cs" />
+    <Compile Include="Devices\BiDirectional\CELL_DYN_RUBY.cs" />
+    <Compile Include="Devices\BiDirectional\CENTAUR_CP.cs" />
+    <Compile Include="Devices\BiDirectional\ADVIA_2120i.cs" />
+    <Compile Include="Devices\BiDirectional\ADVIA1800.cs" />
+    <Compile Include="Devices\BiDirectional\ABXPENTRA_XL80.cs" />
+    <Compile Include="Devices\BiDirectional\ABXFORMAT.cs" />
+    <Compile Include="Devices\BiDirectional\DXC800.cs" />
+    <Compile Include="Devices\BiDirectional\VERSACELL.cs" />
+    <Compile Include="Devices\BiDirectional\COBAS_6000.cs" />
+    <Compile Include="Devices\BiDirectional\COBAS_C311.cs" />
+    <Compile Include="Devices\BiDirectional\COBAS_E411.cs" />
+    <Compile Include="Devices\BiDirectional\COBAS_8000.cs" />
+    <Compile Include="Devices\BiDirectional\INDIKO_PLUS.cs" />
+    <Compile Include="Devices\BiDirectional\DIMENSION.cs" />
+    <Compile Include="Devices\BiDirectional\DIRUICS_T240.cs" />
+    <Compile Include="Devices\BiDirectional\SYSMEXCS2000i.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Devices\BiDirectional\VITROSECiQ.cs" />
+    <Compile Include="Devices\Browse\A25.cs" />
+    <Compile Include="Devices\UniDirectional\BIORAD_D10.cs" />
+    <Compile Include="Devices\BiDirectional\ELECSYS_2010.cs" />
+    <Compile Include="Devices\UniDirectional\CLINITEK_ADVANTUS.cs" />
+    <Compile Include="Devices\UniDirectional\ABXMICRO60.cs" />
+    <Compile Include="Devices\UniDirectional\COBAS_U411.cs" />
+    <Compile Include="Devices\UniDirectional\DIRUI_H100.cs" />
+    <Compile Include="Devices\UniDirectional\DIALAB_500.cs" />
+    <Compile Include="Devices\UniDirectional\IONS.cs" />
+    <Compile Include="Devices\UniDirectional\MINIVIDAS.cs" />
+    <Compile Include="Devices\UniDirectional\URISYS_2400.cs" />
+    <Compile Include="Devices\UniDirectional\VESMATIC_20.cs" />
+    <Compile Include="FrmComportSettings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmComportSettings.Designer.cs">
+      <DependentUpon>FrmComportSettings.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmDBConfig.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmDBConfig.Designer.cs">
+      <DependentUpon>FrmDBConfig.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmOutPut.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmOutPut.Designer.cs">
+      <DependentUpon>FrmOutPut.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmQueryData.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmQueryData.Designer.cs">
+      <DependentUpon>FrmQueryData.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login.designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="A25_Bidirectional.resx">
+      <DependentUpon>A25_Bidirectional.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BatchUpload.resx">
+      <DependentUpon>BatchUpload.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmTCPHome.resx">
+      <DependentUpon>FrmTCPHome.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmHome.resx">
+      <DependentUpon>FrmHome.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmResultTypeDefinition.resx">
+      <DependentUpon>FrmResultTypeDefinition.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmServiceCheck.resx">
+      <DependentUpon>FrmServiceCheck.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SerialPort_Control\MIFClient.resx">
+      <DependentUpon>MIFClient.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SerialPort_Control\MIFServer.resx">
+      <DependentUpon>MIFServer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SerialPort_Control\MIFTCPServer.resx">
+      <DependentUpon>MIFTCPServer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VidasPC_Bidirectional.resx">
+      <DependentUpon>VidasPC_Bidirectional.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmComportSettings.resx">
+      <DependentUpon>FrmComportSettings.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmDBConfig.resx">
+      <DependentUpon>FrmDBConfig.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmOutPut.resx">
+      <DependentUpon>FrmOutPut.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmQueryData.resx">
+      <DependentUpon>FrmQueryData.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SerialPort_Control\BatchUpload.resx">
+      <DependentUpon>BatchUpload.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SerialPort_Control\MIFSerialPort.resx">
+      <DependentUpon>MIFSerialPort.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="CommonClass\StaticVar.cs" />
+    <Compile Include="SerialPort_Control\BatchUpload.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SerialPort_Control\BatchUpload.Designer.cs">
+      <DependentUpon>BatchUpload.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SerialPort_Control\MIFSerialPort.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SerialPort_Control\MIFSerialPort.designer.cs">
+      <DependentUpon>MIFSerialPort.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bird_32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\disc-predator-48x48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Resources\2.png" />
+    <None Include="Resources\3.png" />
+    <None Include="Resources\4.png" />
+    <None Include="Resources\5.png" />
+    <None Include="Resources\6.png" />
+    <None Include="Resources\7.png" />
+    <None Include="Resources\8.png" />
+    <None Include="Resources\close_icon.gif" />
+    <None Include="Resources\disconnect-icon.png" />
+    <None Include="Resources\final_logo.ico" />
+    <None Include="Resources\icon-serial-monitor.png" />
+    <None Include="Resources\led_circle_green.gif" />
+    <None Include="Resources\led_circle_grey.gif" />
+    <None Include="Resources\led_circle_orange.gif" />
+    <None Include="Resources\led_circle_purple.gif" />
+    <None Include="Resources\led_circle_red.gif" />
+    <None Include="Resources\led_circle_yellow.gif" />
+    <None Include="Resources\M3.png" />
+    <None Include="Resources\M.png" />
+    <None Include="Resources\medi-interface.ico" />
+    <None Include="Resources\monitor_test.png" />
+    <None Include="Resources\Settings-icon2.png" />
+    <Content Include="M3.ico" />
+    <None Include="Resources\database_upload_48.png" />
+    <None Include="Resources\bg-gradient.png" />
+    <None Include="Resources\Close.png" />
+    <Content Include="Resources\M3.ico" />
+    <None Include="Resources\upload_48.png" />
+    <None Include="Resources\Upload.png" />
+    <None Include="Resources\UploadGradient.png" />
+    <None Include="Resources\Very-Basic-Upload-icon.png" />
+    <None Include="Resources\up_64.png" />
+    <None Include="Resources\UpSqure2.png" />
+    <Content Include="SerialPort_Control\serial-port.ico" />
+    <Content Include="SerialPort_Control\serial-port.png" />
+    <None Include="Service References\GetTestDetails_WS\DeviceIntegration.GetTestDetails_WS.DeviceImportData.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\GetTestDetails_WS\IntegrationServices.disco" />
+    <None Include="Service References\GetTestDetails_WS\IntegrationServices.wsdl" />
+    <None Include="Service References\GetTestDetails_WS\configuration91.svcinfo" />
+    <None Include="Service References\GetTestDetails_WS\configuration.svcinfo" />
+    <None Include="Service References\GetTestDetails_WS\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <Content Include="Settings\Settings.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadataStorage Include="Service References\GetTestDetails_WS\" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

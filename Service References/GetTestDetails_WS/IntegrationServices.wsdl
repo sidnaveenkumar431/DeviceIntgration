@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="GetTestCodesForBarCodes">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="DeviceID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="lstBarCode" type="tns:ArrayOfDeviceImportData" />
+            <s:element minOccurs="0" maxOccurs="1" name="SecurityToken" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfDeviceImportData">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="DeviceImportData" nillable="true" type="tns:DeviceImportData" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="DeviceImportData">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="BarCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="TestCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DeviceSampleDesc" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PatientName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PatientNumber" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ExternalVisitID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PatientAge" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PatientSex" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetTestCodesForBarCodesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="lstTestCode" type="tns:ArrayOfDeviceImportData" />
+            <s:element minOccurs="1" maxOccurs="1" name="TranStatus" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="GetTestCodesForBarCodesSoapIn">
+    <wsdl:part name="parameters" element="tns:GetTestCodesForBarCodes" />
+  </wsdl:message>
+  <wsdl:message name="GetTestCodesForBarCodesSoapOut">
+    <wsdl:part name="parameters" element="tns:GetTestCodesForBarCodesResponse" />
+  </wsdl:message>
+  <wsdl:portType name="IntegrationServicesSoap">
+    <wsdl:operation name="GetTestCodesForBarCodes">
+      <wsdl:input message="tns:GetTestCodesForBarCodesSoapIn" />
+      <wsdl:output message="tns:GetTestCodesForBarCodesSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="IntegrationServicesSoap" type="tns:IntegrationServicesSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetTestCodesForBarCodes">
+      <soap:operation soapAction="http://tempuri.org/GetTestCodesForBarCodes" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="IntegrationServicesSoap12" type="tns:IntegrationServicesSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetTestCodesForBarCodes">
+      <soap12:operation soapAction="http://tempuri.org/GetTestCodesForBarCodes" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="IntegrationServices">
+    <wsdl:port name="IntegrationServicesSoap" binding="tns:IntegrationServicesSoap">
+      <soap:address location="http://localhost:4395/IntegrationServices.asmx" />
+    </wsdl:port>
+    <wsdl:port name="IntegrationServicesSoap12" binding="tns:IntegrationServicesSoap12">
+      <soap12:address location="http://localhost:4395/IntegrationServices.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

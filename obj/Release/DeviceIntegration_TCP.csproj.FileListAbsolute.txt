@@ -1,0 +1,459 @@
+E:\AROKIASWAMY\Product\DeviceIntegration\bin\Debug\DeviceIntegration.exe.config
+E:\AROKIASWAMY\Product\DeviceIntegration\bin\Debug\DeviceIntegration.exe
+E:\AROKIASWAMY\Product\DeviceIntegration\bin\Debug\DeviceIntegration.pdb
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Release\ResolveAssemblyReference.cache
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Release\DeviceIntegration.A25_Bidirectional.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Release\DeviceIntegration.BatchUpload.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Release\DeviceIntegration.FrmHome1.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Release\DeviceIntegration.FrmHome.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Release\DeviceIntegration.FrmResultTypeDefinition.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Release\DeviceIntegration.FrmServiceCheck.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Release\MIFServer.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Release\MIFTCPServer.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Release\DeviceIntegration.VIDASPC_Bidirectional.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Release\DeviceIntegration.FrmComportSettings.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Release\DeviceIntegration.FrmDBConfig.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Release\DeviceIntegration.FrmOutPut.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Release\DeviceIntegration.FrmQueryData.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Release\DeviceIntegration.Login.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Release\DeviceIntegration.Properties.Resources.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Release\BatchUpload.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Release\MIFSerialPort.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Release\DeviceIntegration_TCP.csproj.GenerateResource.Cache
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Release\DeviceIntegration.exe
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Release\DeviceIntegration.pdb
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Release\MIFClient.resources
+C:\Iruthaya\Iruthaya Raj\DeviceIntegration1HL7\bin\Debug\DeviceIntegration.exe.config
+C:\Iruthaya\Iruthaya Raj\DeviceIntegration1HL7\obj\Release\DeviceIntegration.exe
+C:\Iruthaya\Iruthaya Raj\DeviceIntegration1HL7\obj\Release\DeviceIntegration.pdb
+C:\Iruthaya\Iruthaya Raj\DeviceIntegration1HL7\bin\Debug\DeviceIntegration.exe
+C:\Iruthaya\Iruthaya Raj\DeviceIntegration1HL7\bin\Debug\DeviceIntegration.pdb
+C:\Iruthaya\Iruthaya Raj\DeviceIntegration1HL7\obj\Release\ResolveAssemblyReference.cache
+C:\Iruthaya\Iruthaya Raj\DeviceIntegration1HL7\obj\Release\DeviceIntegration.A25_Bidirectional.resources
+C:\Iruthaya\Iruthaya Raj\DeviceIntegration1HL7\obj\Release\DeviceIntegration.BatchUpload.resources
+C:\Iruthaya\Iruthaya Raj\DeviceIntegration1HL7\obj\Release\DeviceIntegration.FrmHome1.resources
+C:\Iruthaya\Iruthaya Raj\DeviceIntegration1HL7\obj\Release\DeviceIntegration.FrmHome.resources
+C:\Iruthaya\Iruthaya Raj\DeviceIntegration1HL7\obj\Release\DeviceIntegration.FrmResultTypeDefinition.resources
+C:\Iruthaya\Iruthaya Raj\DeviceIntegration1HL7\obj\Release\DeviceIntegration.FrmServiceCheck.resources
+C:\Iruthaya\Iruthaya Raj\DeviceIntegration1HL7\obj\Release\MIFClient.resources
+C:\Iruthaya\Iruthaya Raj\DeviceIntegration1HL7\obj\Release\MIFServer.resources
+C:\Iruthaya\Iruthaya Raj\DeviceIntegration1HL7\obj\Release\MIFTCPServer.resources
+C:\Iruthaya\Iruthaya Raj\DeviceIntegration1HL7\obj\Release\DeviceIntegration.VIDASPC_Bidirectional.resources
+C:\Iruthaya\Iruthaya Raj\DeviceIntegration1HL7\obj\Release\DeviceIntegration.FrmComportSettings.resources
+C:\Iruthaya\Iruthaya Raj\DeviceIntegration1HL7\obj\Release\DeviceIntegration.FrmDBConfig.resources
+C:\Iruthaya\Iruthaya Raj\DeviceIntegration1HL7\obj\Release\DeviceIntegration.FrmOutPut.resources
+C:\Iruthaya\Iruthaya Raj\DeviceIntegration1HL7\obj\Release\DeviceIntegration.FrmQueryData.resources
+C:\Iruthaya\Iruthaya Raj\DeviceIntegration1HL7\obj\Release\DeviceIntegration.Login.resources
+C:\Iruthaya\Iruthaya Raj\DeviceIntegration1HL7\obj\Release\DeviceIntegration.Properties.Resources.resources
+C:\Iruthaya\Iruthaya Raj\DeviceIntegration1HL7\obj\Release\BatchUpload.resources
+C:\Iruthaya\Iruthaya Raj\DeviceIntegration1HL7\obj\Release\MIFSerialPort.resources
+C:\Iruthaya\Iruthaya Raj\DeviceIntegration1HL7\obj\Release\DeviceIntegration_TCP.csproj.GenerateResource.Cache
+C:\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\bin\Debug\DeviceIntegration.exe.config
+C:\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.exe
+C:\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.pdb
+C:\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\bin\Debug\DeviceIntegration.exe
+C:\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\bin\Debug\DeviceIntegration.pdb
+C:\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\ResolveAssemblyReference.cache
+C:\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.A25_Bidirectional.resources
+C:\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.BatchUpload.resources
+C:\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.FrmHome1.resources
+C:\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.FrmHome.resources
+C:\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.FrmResultTypeDefinition.resources
+C:\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.FrmServiceCheck.resources
+C:\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\MIFClient.resources
+C:\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\MIFServer.resources
+C:\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\MIFTCPServer.resources
+C:\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.VIDASPC_Bidirectional.resources
+C:\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.FrmComportSettings.resources
+C:\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.FrmDBConfig.resources
+C:\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.FrmOutPut.resources
+C:\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.FrmQueryData.resources
+C:\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.Login.resources
+C:\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.Properties.Resources.resources
+C:\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\BatchUpload.resources
+C:\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\MIFSerialPort.resources
+C:\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration_TCP.csproj.GenerateResource.Cache
+E:\Iruthaya Raj\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\bin\Debug\DeviceIntegration.exe.config
+E:\Iruthaya Raj\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\bin\Debug\DeviceIntegration.exe
+E:\Iruthaya Raj\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\bin\Debug\DeviceIntegration.pdb
+E:\Iruthaya Raj\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\ResolveAssemblyReference.cache
+E:\Iruthaya Raj\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.A25_Bidirectional.resources
+E:\Iruthaya Raj\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.BatchUpload.resources
+E:\Iruthaya Raj\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.FrmHome1.resources
+E:\Iruthaya Raj\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.FrmHome.resources
+E:\Iruthaya Raj\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.FrmResultTypeDefinition.resources
+E:\Iruthaya Raj\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.FrmServiceCheck.resources
+E:\Iruthaya Raj\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\MIFClient.resources
+E:\Iruthaya Raj\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\MIFServer.resources
+E:\Iruthaya Raj\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\MIFTCPServer.resources
+E:\Iruthaya Raj\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.VIDASPC_Bidirectional.resources
+E:\Iruthaya Raj\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.FrmComportSettings.resources
+E:\Iruthaya Raj\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.FrmDBConfig.resources
+E:\Iruthaya Raj\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.FrmOutPut.resources
+E:\Iruthaya Raj\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.FrmQueryData.resources
+E:\Iruthaya Raj\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.Login.resources
+E:\Iruthaya Raj\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.Properties.Resources.resources
+E:\Iruthaya Raj\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\BatchUpload.resources
+E:\Iruthaya Raj\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\MIFSerialPort.resources
+E:\Iruthaya Raj\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration_TCP.csproj.GenerateResource.Cache
+E:\Iruthaya Raj\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.exe
+E:\Iruthaya Raj\Iruthaya\Iruthaya Raj\HL7 Protocol\IruHL7\obj\Release\DeviceIntegration.pdb
+D:\medi_bc\IruHL7\bin\Debug\DeviceIntegration.exe.config
+D:\medi_bc\IruHL7\obj\Release\DeviceIntegration.exe
+D:\medi_bc\IruHL7\obj\Release\DeviceIntegration.pdb
+D:\medi_bc\IruHL7\bin\Debug\DeviceIntegration.exe
+D:\medi_bc\IruHL7\bin\Debug\DeviceIntegration.pdb
+D:\medi_bc\IruHL7\obj\Release\ResolveAssemblyReference.cache
+D:\medi_bc\IruHL7\obj\Release\DeviceIntegration.A25_Bidirectional.resources
+D:\medi_bc\IruHL7\obj\Release\DeviceIntegration.BatchUpload.resources
+D:\medi_bc\IruHL7\obj\Release\DeviceIntegration.FrmHome1.resources
+D:\medi_bc\IruHL7\obj\Release\DeviceIntegration.FrmHome.resources
+D:\medi_bc\IruHL7\obj\Release\DeviceIntegration.FrmResultTypeDefinition.resources
+D:\medi_bc\IruHL7\obj\Release\DeviceIntegration.FrmServiceCheck.resources
+D:\medi_bc\IruHL7\obj\Release\MIFClient.resources
+D:\medi_bc\IruHL7\obj\Release\MIFServer.resources
+D:\medi_bc\IruHL7\obj\Release\MIFTCPServer.resources
+D:\medi_bc\IruHL7\obj\Release\DeviceIntegration.VIDASPC_Bidirectional.resources
+D:\medi_bc\IruHL7\obj\Release\DeviceIntegration.FrmComportSettings.resources
+D:\medi_bc\IruHL7\obj\Release\DeviceIntegration.FrmDBConfig.resources
+D:\medi_bc\IruHL7\obj\Release\DeviceIntegration.FrmOutPut.resources
+D:\medi_bc\IruHL7\obj\Release\DeviceIntegration.FrmQueryData.resources
+D:\medi_bc\IruHL7\obj\Release\DeviceIntegration.Login.resources
+D:\medi_bc\IruHL7\obj\Release\DeviceIntegration.Properties.Resources.resources
+D:\medi_bc\IruHL7\obj\Release\BatchUpload.resources
+D:\medi_bc\IruHL7\obj\Release\MIFSerialPort.resources
+D:\medi_bc\IruHL7\obj\Release\DeviceIntegration_TCP.csproj.GenerateResource.Cache
+E:\Iruthaya Raj\IruHL7\bin\Debug\DeviceIntegration.exe.config
+E:\Iruthaya Raj\IruHL7\bin\Debug\DeviceIntegration.exe
+E:\Iruthaya Raj\IruHL7\bin\Debug\DeviceIntegration.pdb
+E:\Iruthaya Raj\IruHL7\obj\Release\ResolveAssemblyReference.cache
+E:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.A25_Bidirectional.resources
+E:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.BatchUpload.resources
+E:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.FrmHome1.resources
+E:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.FrmHome.resources
+E:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.FrmResultTypeDefinition.resources
+E:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.FrmServiceCheck.resources
+E:\Iruthaya Raj\IruHL7\obj\Release\MIFClient.resources
+E:\Iruthaya Raj\IruHL7\obj\Release\MIFServer.resources
+E:\Iruthaya Raj\IruHL7\obj\Release\MIFTCPServer.resources
+E:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.VIDASPC_Bidirectional.resources
+E:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.FrmComportSettings.resources
+E:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.FrmDBConfig.resources
+E:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.FrmOutPut.resources
+E:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.FrmQueryData.resources
+E:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.Login.resources
+E:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.Properties.Resources.resources
+E:\Iruthaya Raj\IruHL7\obj\Release\BatchUpload.resources
+E:\Iruthaya Raj\IruHL7\obj\Release\MIFSerialPort.resources
+E:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration_TCP.csproj.GenerateResource.Cache
+E:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.exe
+E:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.pdb
+D:\Iruthaya Raj\IruHL7\bin\Debug\DeviceIntegration.exe.config
+D:\Iruthaya Raj\IruHL7\bin\Debug\DeviceIntegration.exe
+D:\Iruthaya Raj\IruHL7\bin\Debug\DeviceIntegration.pdb
+D:\Iruthaya Raj\IruHL7\obj\Release\ResolveAssemblyReference.cache
+D:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.A25_Bidirectional.resources
+D:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.BatchUpload.resources
+D:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.FrmHome1.resources
+D:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.FrmHome.resources
+D:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.FrmResultTypeDefinition.resources
+D:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.FrmServiceCheck.resources
+D:\Iruthaya Raj\IruHL7\obj\Release\MIFClient.resources
+D:\Iruthaya Raj\IruHL7\obj\Release\MIFServer.resources
+D:\Iruthaya Raj\IruHL7\obj\Release\MIFTCPServer.resources
+D:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.VIDASPC_Bidirectional.resources
+D:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.FrmComportSettings.resources
+D:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.FrmDBConfig.resources
+D:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.FrmOutPut.resources
+D:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.FrmQueryData.resources
+D:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.Login.resources
+D:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.Properties.Resources.resources
+D:\Iruthaya Raj\IruHL7\obj\Release\BatchUpload.resources
+D:\Iruthaya Raj\IruHL7\obj\Release\MIFSerialPort.resources
+D:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration_TCP.csproj.GenerateResource.Cache
+D:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.exe
+D:\Iruthaya Raj\IruHL7\obj\Release\DeviceIntegration.pdb
+D:\Iruthaya Raj\Clients\NMC\IruHL7\bin\Debug\DeviceIntegration.exe.config
+D:\Iruthaya Raj\Clients\NMC\IruHL7\bin\Debug\DeviceIntegration.exe
+D:\Iruthaya Raj\Clients\NMC\IruHL7\bin\Debug\DeviceIntegration.pdb
+D:\Iruthaya Raj\Clients\NMC\IruHL7\obj\Release\ResolveAssemblyReference.cache
+D:\Iruthaya Raj\Clients\NMC\IruHL7\obj\Release\DeviceIntegration.A25_Bidirectional.resources
+D:\Iruthaya Raj\Clients\NMC\IruHL7\obj\Release\DeviceIntegration.BatchUpload.resources
+D:\Iruthaya Raj\Clients\NMC\IruHL7\obj\Release\DeviceIntegration.FrmHome1.resources
+D:\Iruthaya Raj\Clients\NMC\IruHL7\obj\Release\DeviceIntegration.FrmHome.resources
+D:\Iruthaya Raj\Clients\NMC\IruHL7\obj\Release\DeviceIntegration.FrmResultTypeDefinition.resources
+D:\Iruthaya Raj\Clients\NMC\IruHL7\obj\Release\DeviceIntegration.FrmServiceCheck.resources
+D:\Iruthaya Raj\Clients\NMC\IruHL7\obj\Release\MIFClient.resources
+D:\Iruthaya Raj\Clients\NMC\IruHL7\obj\Release\MIFServer.resources
+D:\Iruthaya Raj\Clients\NMC\IruHL7\obj\Release\MIFTCPServer.resources
+D:\Iruthaya Raj\Clients\NMC\IruHL7\obj\Release\DeviceIntegration.VIDASPC_Bidirectional.resources
+D:\Iruthaya Raj\Clients\NMC\IruHL7\obj\Release\DeviceIntegration.FrmComportSettings.resources
+D:\Iruthaya Raj\Clients\NMC\IruHL7\obj\Release\DeviceIntegration.FrmDBConfig.resources
+D:\Iruthaya Raj\Clients\NMC\IruHL7\obj\Release\DeviceIntegration.FrmOutPut.resources
+D:\Iruthaya Raj\Clients\NMC\IruHL7\obj\Release\DeviceIntegration.FrmQueryData.resources
+D:\Iruthaya Raj\Clients\NMC\IruHL7\obj\Release\DeviceIntegration.Login.resources
+D:\Iruthaya Raj\Clients\NMC\IruHL7\obj\Release\DeviceIntegration.Properties.Resources.resources
+D:\Iruthaya Raj\Clients\NMC\IruHL7\obj\Release\BatchUpload.resources
+D:\Iruthaya Raj\Clients\NMC\IruHL7\obj\Release\MIFSerialPort.resources
+D:\Iruthaya Raj\Clients\NMC\IruHL7\obj\Release\DeviceIntegration_TCP.csproj.GenerateResource.Cache
+D:\Iruthaya Raj\Clients\NMC\IruHL7\obj\Release\DeviceIntegration.exe
+D:\Iruthaya Raj\Clients\NMC\IruHL7\obj\Release\DeviceIntegration.pdb
+E:\prakash\NMC\IruHL7\bin\Debug\DeviceIntegration.exe.config
+E:\prakash\NMC\IruHL7\bin\Debug\DeviceIntegration.exe
+E:\prakash\NMC\IruHL7\bin\Debug\DeviceIntegration.pdb
+E:\prakash\NMC\IruHL7\obj\Release\ResolveAssemblyReference.cache
+E:\prakash\NMC\IruHL7\obj\Release\DeviceIntegration.A25_Bidirectional.resources
+E:\prakash\NMC\IruHL7\obj\Release\DeviceIntegration.BatchUpload.resources
+E:\prakash\NMC\IruHL7\obj\Release\DeviceIntegration.FrmHome1.resources
+E:\prakash\NMC\IruHL7\obj\Release\DeviceIntegration.FrmHome.resources
+E:\prakash\NMC\IruHL7\obj\Release\DeviceIntegration.FrmResultTypeDefinition.resources
+E:\prakash\NMC\IruHL7\obj\Release\DeviceIntegration.FrmServiceCheck.resources
+E:\prakash\NMC\IruHL7\obj\Release\MIFClient.resources
+E:\prakash\NMC\IruHL7\obj\Release\MIFServer.resources
+E:\prakash\NMC\IruHL7\obj\Release\MIFTCPServer.resources
+E:\prakash\NMC\IruHL7\obj\Release\DeviceIntegration.VIDASPC_Bidirectional.resources
+E:\prakash\NMC\IruHL7\obj\Release\DeviceIntegration.FrmComportSettings.resources
+E:\prakash\NMC\IruHL7\obj\Release\DeviceIntegration.FrmDBConfig.resources
+E:\prakash\NMC\IruHL7\obj\Release\DeviceIntegration.FrmOutPut.resources
+E:\prakash\NMC\IruHL7\obj\Release\DeviceIntegration.FrmQueryData.resources
+E:\prakash\NMC\IruHL7\obj\Release\DeviceIntegration.Login.resources
+E:\prakash\NMC\IruHL7\obj\Release\DeviceIntegration.Properties.Resources.resources
+E:\prakash\NMC\IruHL7\obj\Release\BatchUpload.resources
+E:\prakash\NMC\IruHL7\obj\Release\MIFSerialPort.resources
+E:\prakash\NMC\IruHL7\obj\Release\DeviceIntegration_TCP.csproj.GenerateResource.Cache
+E:\prakash\NMC\IruHL7\obj\Release\DeviceIntegration.exe
+E:\prakash\NMC\IruHL7\obj\Release\DeviceIntegration.pdb
+E:\prakash\NMC\Devices\IruHL7\bin\Debug\DeviceIntegration.exe.config
+E:\prakash\NMC\Devices\IruHL7\bin\Debug\DeviceIntegration.exe
+E:\prakash\NMC\Devices\IruHL7\bin\Debug\DeviceIntegration.pdb
+E:\prakash\NMC\Devices\IruHL7\obj\Release\ResolveAssemblyReference.cache
+E:\prakash\NMC\Devices\IruHL7\obj\Release\DeviceIntegration.A25_Bidirectional.resources
+E:\prakash\NMC\Devices\IruHL7\obj\Release\DeviceIntegration.BatchUpload.resources
+E:\prakash\NMC\Devices\IruHL7\obj\Release\DeviceIntegration.FrmHome1.resources
+E:\prakash\NMC\Devices\IruHL7\obj\Release\DeviceIntegration.FrmHome.resources
+E:\prakash\NMC\Devices\IruHL7\obj\Release\DeviceIntegration.FrmResultTypeDefinition.resources
+E:\prakash\NMC\Devices\IruHL7\obj\Release\DeviceIntegration.FrmServiceCheck.resources
+E:\prakash\NMC\Devices\IruHL7\obj\Release\MIFClient.resources
+E:\prakash\NMC\Devices\IruHL7\obj\Release\MIFServer.resources
+E:\prakash\NMC\Devices\IruHL7\obj\Release\MIFTCPServer.resources
+E:\prakash\NMC\Devices\IruHL7\obj\Release\DeviceIntegration.VIDASPC_Bidirectional.resources
+E:\prakash\NMC\Devices\IruHL7\obj\Release\DeviceIntegration.FrmComportSettings.resources
+E:\prakash\NMC\Devices\IruHL7\obj\Release\DeviceIntegration.FrmDBConfig.resources
+E:\prakash\NMC\Devices\IruHL7\obj\Release\DeviceIntegration.FrmOutPut.resources
+E:\prakash\NMC\Devices\IruHL7\obj\Release\DeviceIntegration.FrmQueryData.resources
+E:\prakash\NMC\Devices\IruHL7\obj\Release\DeviceIntegration.Login.resources
+E:\prakash\NMC\Devices\IruHL7\obj\Release\DeviceIntegration.Properties.Resources.resources
+E:\prakash\NMC\Devices\IruHL7\obj\Release\BatchUpload.resources
+E:\prakash\NMC\Devices\IruHL7\obj\Release\MIFSerialPort.resources
+E:\prakash\NMC\Devices\IruHL7\obj\Release\DeviceIntegration_TCP.csproj.GenerateResource.Cache
+E:\prakash\NMC\Devices\IruHL7\obj\Release\DeviceIntegration.exe
+E:\prakash\NMC\Devices\IruHL7\obj\Release\DeviceIntegration.pdb
+D:\Iruthaya Raj\Clients\NMC\Prakash\Source_NMC\IruHL7\obj\Release\ResolveAssemblyReference.cache
+D:\Iruthaya Raj\Clients\NMC\Prakash\Source_NMC\IruHL7\obj\Release\DeviceIntegration.A25_Bidirectional.resources
+D:\Iruthaya Raj\Clients\NMC\Prakash\Source_NMC\IruHL7\obj\Release\DeviceIntegration.BatchUpload.resources
+D:\Iruthaya Raj\Clients\NMC\Prakash\Source_NMC\IruHL7\obj\Release\DeviceIntegration.FrmHome1.resources
+D:\Iruthaya Raj\Clients\NMC\Prakash\Source_NMC\IruHL7\obj\Release\DeviceIntegration.FrmHome.resources
+D:\Iruthaya Raj\Clients\NMC\Prakash\Source_NMC\IruHL7\obj\Release\DeviceIntegration.FrmResultTypeDefinition.resources
+D:\Iruthaya Raj\Clients\NMC\Prakash\Source_NMC\IruHL7\obj\Release\DeviceIntegration.FrmServiceCheck.resources
+D:\Iruthaya Raj\Clients\NMC\Prakash\Source_NMC\IruHL7\obj\Release\MIFClient.resources
+D:\Iruthaya Raj\Clients\NMC\Prakash\Source_NMC\IruHL7\obj\Release\MIFServer.resources
+D:\Iruthaya Raj\Clients\NMC\Prakash\Source_NMC\IruHL7\obj\Release\MIFTCPServer.resources
+D:\Iruthaya Raj\Clients\NMC\Prakash\Source_NMC\IruHL7\obj\Release\DeviceIntegration.VIDASPC_Bidirectional.resources
+D:\Iruthaya Raj\Clients\NMC\Prakash\Source_NMC\IruHL7\obj\Release\DeviceIntegration.FrmComportSettings.resources
+D:\Iruthaya Raj\Clients\NMC\Prakash\Source_NMC\IruHL7\obj\Release\DeviceIntegration.FrmDBConfig.resources
+D:\Iruthaya Raj\Clients\NMC\Prakash\Source_NMC\IruHL7\obj\Release\DeviceIntegration.FrmOutPut.resources
+D:\Iruthaya Raj\Clients\NMC\Prakash\Source_NMC\IruHL7\obj\Release\DeviceIntegration.FrmQueryData.resources
+D:\Iruthaya Raj\Clients\NMC\Prakash\Source_NMC\IruHL7\obj\Release\DeviceIntegration.Login.resources
+D:\Iruthaya Raj\Clients\NMC\Prakash\Source_NMC\IruHL7\obj\Release\DeviceIntegration.Properties.Resources.resources
+D:\Iruthaya Raj\Clients\NMC\Prakash\Source_NMC\IruHL7\obj\Release\BatchUpload.resources
+D:\Iruthaya Raj\Clients\NMC\Prakash\Source_NMC\IruHL7\obj\Release\MIFSerialPort.resources
+D:\Iruthaya Raj\Clients\NMC\Prakash\Source_NMC\IruHL7\obj\Release\DeviceIntegration_TCP.csproj.GenerateResource.Cache
+D:\Iruthaya Raj\Clients\NMC\Prakash\Source_NMC\IruHL7\bin\Debug\CobasB121.exe.config
+D:\Iruthaya Raj\Clients\NMC\Prakash\Source_NMC\IruHL7\bin\Debug\CobasB121.exe
+D:\Iruthaya Raj\Clients\NMC\Prakash\Source_NMC\IruHL7\bin\Debug\CobasB121.pdb
+D:\Iruthaya Raj\Clients\NMC\Prakash\Source_NMC\IruHL7\obj\Release\CobasB121.exe
+D:\Iruthaya Raj\Clients\NMC\Prakash\Source_NMC\IruHL7\obj\Release\CobasB121.pdb
+E:\prakash\NMC\Alzahra\Devices\IruHL7\obj\Release\ResolveAssemblyReference.cache
+E:\prakash\NMC\Alzahra\Devices\IruHL7\obj\Release\DeviceIntegration.A25_Bidirectional.resources
+E:\prakash\NMC\Alzahra\Devices\IruHL7\obj\Release\DeviceIntegration.BatchUpload.resources
+E:\prakash\NMC\Alzahra\Devices\IruHL7\obj\Release\DeviceIntegration.FrmHome1.resources
+E:\prakash\NMC\Alzahra\Devices\IruHL7\obj\Release\DeviceIntegration.FrmHome.resources
+E:\prakash\NMC\Alzahra\Devices\IruHL7\obj\Release\DeviceIntegration.FrmResultTypeDefinition.resources
+E:\prakash\NMC\Alzahra\Devices\IruHL7\obj\Release\DeviceIntegration.FrmServiceCheck.resources
+E:\prakash\NMC\Alzahra\Devices\IruHL7\obj\Release\MIFClient.resources
+E:\prakash\NMC\Alzahra\Devices\IruHL7\obj\Release\MIFServer.resources
+E:\prakash\NMC\Alzahra\Devices\IruHL7\obj\Release\MIFTCPServer.resources
+E:\prakash\NMC\Alzahra\Devices\IruHL7\obj\Release\DeviceIntegration.VIDASPC_Bidirectional.resources
+E:\prakash\NMC\Alzahra\Devices\IruHL7\obj\Release\DeviceIntegration.FrmComportSettings.resources
+E:\prakash\NMC\Alzahra\Devices\IruHL7\obj\Release\DeviceIntegration.FrmDBConfig.resources
+E:\prakash\NMC\Alzahra\Devices\IruHL7\obj\Release\DeviceIntegration.FrmOutPut.resources
+E:\prakash\NMC\Alzahra\Devices\IruHL7\obj\Release\DeviceIntegration.FrmQueryData.resources
+E:\prakash\NMC\Alzahra\Devices\IruHL7\obj\Release\DeviceIntegration.Login.resources
+E:\prakash\NMC\Alzahra\Devices\IruHL7\obj\Release\DeviceIntegration.Properties.Resources.resources
+E:\prakash\NMC\Alzahra\Devices\IruHL7\obj\Release\BatchUpload.resources
+E:\prakash\NMC\Alzahra\Devices\IruHL7\obj\Release\MIFSerialPort.resources
+E:\prakash\NMC\Alzahra\Devices\IruHL7\obj\Release\DeviceIntegration_TCP.csproj.GenerateResource.Cache
+E:\prakash\NMC\Alzahra\Devices\IruHL7\bin\Debug\Royal_Abbot_Alinity_7337.exe.config
+E:\prakash\NMC\Alzahra\Devices\IruHL7\bin\Debug\Royal_Abbot_Alinity_7337.exe
+E:\prakash\NMC\Alzahra\Devices\IruHL7\bin\Debug\Royal_Abbot_Alinity_7337.pdb
+E:\prakash\NMC\Alzahra\Devices\IruHL7\obj\Release\Royal_Abbot_Alinity_7337.exe
+E:\prakash\NMC\Alzahra\Devices\IruHL7\obj\Release\Royal_Abbot_Alinity_7337.pdb
+E:\prakash\IruHL7\bin\Debug\Device Integration.exe.config
+E:\prakash\IruHL7\bin\Debug\Device Integration.exe
+E:\prakash\IruHL7\bin\Debug\Device Integration.pdb
+E:\prakash\IruHL7\obj\Release\ResolveAssemblyReference.cache
+E:\prakash\IruHL7\obj\Release\DeviceIntegration.A25_Bidirectional.resources
+E:\prakash\IruHL7\obj\Release\DeviceIntegration.BatchUpload.resources
+E:\prakash\IruHL7\obj\Release\DeviceIntegration.FrmHome1.resources
+E:\prakash\IruHL7\obj\Release\DeviceIntegration.FrmHome.resources
+E:\prakash\IruHL7\obj\Release\DeviceIntegration.FrmResultTypeDefinition.resources
+E:\prakash\IruHL7\obj\Release\DeviceIntegration.FrmServiceCheck.resources
+E:\prakash\IruHL7\obj\Release\MIFClient.resources
+E:\prakash\IruHL7\obj\Release\MIFServer.resources
+E:\prakash\IruHL7\obj\Release\MIFTCPServer.resources
+E:\prakash\IruHL7\obj\Release\DeviceIntegration.VIDASPC_Bidirectional.resources
+E:\prakash\IruHL7\obj\Release\DeviceIntegration.FrmComportSettings.resources
+E:\prakash\IruHL7\obj\Release\DeviceIntegration.FrmDBConfig.resources
+E:\prakash\IruHL7\obj\Release\DeviceIntegration.FrmOutPut.resources
+E:\prakash\IruHL7\obj\Release\DeviceIntegration.FrmQueryData.resources
+E:\prakash\IruHL7\obj\Release\DeviceIntegration.Login.resources
+E:\prakash\IruHL7\obj\Release\DeviceIntegration.Properties.Resources.resources
+E:\prakash\IruHL7\obj\Release\BatchUpload.resources
+E:\prakash\IruHL7\obj\Release\MIFSerialPort.resources
+E:\prakash\IruHL7\obj\Release\DeviceIntegration_TCP.csproj.GenerateResource.Cache
+E:\prakash\IruHL7\obj\Release\Device Integration.exe
+E:\prakash\IruHL7\obj\Release\Device Integration.pdb
+D:\prakash\IruHL7\bin\Debug\Device Integration.exe.config
+D:\prakash\IruHL7\bin\Debug\Device Integration.exe
+D:\prakash\IruHL7\bin\Debug\Device Integration.pdb
+D:\prakash\IruHL7\obj\Release\DeviceIntegration.A25_Bidirectional.resources
+D:\prakash\IruHL7\obj\Release\DeviceIntegration.BatchUpload.resources
+D:\prakash\IruHL7\obj\Release\DeviceIntegration.FrmHome1.resources
+D:\prakash\IruHL7\obj\Release\DeviceIntegration.FrmHome.resources
+D:\prakash\IruHL7\obj\Release\DeviceIntegration.FrmResultTypeDefinition.resources
+D:\prakash\IruHL7\obj\Release\DeviceIntegration.FrmServiceCheck.resources
+D:\prakash\IruHL7\obj\Release\MIFClient.resources
+D:\prakash\IruHL7\obj\Release\MIFServer.resources
+D:\prakash\IruHL7\obj\Release\MIFTCPServer.resources
+D:\prakash\IruHL7\obj\Release\DeviceIntegration.VIDASPC_Bidirectional.resources
+D:\prakash\IruHL7\obj\Release\DeviceIntegration.FrmComportSettings.resources
+D:\prakash\IruHL7\obj\Release\DeviceIntegration.FrmDBConfig.resources
+D:\prakash\IruHL7\obj\Release\DeviceIntegration.FrmOutPut.resources
+D:\prakash\IruHL7\obj\Release\DeviceIntegration.FrmQueryData.resources
+D:\prakash\IruHL7\obj\Release\DeviceIntegration.Login.resources
+D:\prakash\IruHL7\obj\Release\DeviceIntegration.Properties.Resources.resources
+D:\prakash\IruHL7\obj\Release\BatchUpload.resources
+D:\prakash\IruHL7\obj\Release\MIFSerialPort.resources
+D:\prakash\IruHL7\obj\Release\DeviceIntegration_TCP.csproj.GenerateResource.Cache
+D:\prakash\IruHL7\obj\Release\Device Integration.exe
+D:\prakash\IruHL7\obj\Release\Device Integration.pdb
+D:\prakash\IruHL7\obj\Release\DeviceIntegration_TCP.csprojResolveAssemblyReference.cache
+D:\prakash\Prakash_TCP\bin\Debug\Device Integration.exe.config
+D:\prakash\Prakash_TCP\obj\Release\Device Integration.exe
+D:\prakash\Prakash_TCP\obj\Release\Device Integration.pdb
+D:\prakash\Sources\Lal path Labs\Prakash_TCP\bin\Debug\Device Integration.exe.config
+D:\prakash\Sources\Lal path Labs\Prakash_TCP\obj\Release\Device Integration.exe
+D:\prakash\Sources\Lal path Labs\Prakash_TCP\obj\Release\Device Integration.pdb
+D:\prakash\Sources\Lal path Labs\Prakash_TCP\obj\Release\DeviceIntegration_TCP.csprojResolveAssemblyReference.cache
+D:\prakash\Sources\Lal path Labs\Prakash_TCP\obj\Release\DeviceIntegration.A25_Bidirectional.resources
+D:\prakash\Sources\Lal path Labs\Prakash_TCP\obj\Release\DeviceIntegration.BatchUpload.resources
+D:\prakash\Sources\Lal path Labs\Prakash_TCP\obj\Release\DeviceIntegration.FrmHome1.resources
+D:\prakash\Sources\Lal path Labs\Prakash_TCP\obj\Release\DeviceIntegration.FrmHome.resources
+D:\prakash\Sources\Lal path Labs\Prakash_TCP\obj\Release\DeviceIntegration.FrmResultTypeDefinition.resources
+D:\prakash\Sources\Lal path Labs\Prakash_TCP\obj\Release\DeviceIntegration.FrmServiceCheck.resources
+D:\prakash\Sources\Lal path Labs\Prakash_TCP\obj\Release\MIFClient.resources
+D:\prakash\Sources\Lal path Labs\Prakash_TCP\obj\Release\MIFServer.resources
+D:\prakash\Sources\Lal path Labs\Prakash_TCP\obj\Release\MIFTCPServer.resources
+D:\prakash\Sources\Lal path Labs\Prakash_TCP\obj\Release\DeviceIntegration.VIDASPC_Bidirectional.resources
+D:\prakash\Sources\Lal path Labs\Prakash_TCP\obj\Release\DeviceIntegration.FrmComportSettings.resources
+D:\prakash\Sources\Lal path Labs\Prakash_TCP\obj\Release\DeviceIntegration.FrmDBConfig.resources
+D:\prakash\Sources\Lal path Labs\Prakash_TCP\obj\Release\DeviceIntegration.FrmOutPut.resources
+D:\prakash\Sources\Lal path Labs\Prakash_TCP\obj\Release\DeviceIntegration.FrmQueryData.resources
+D:\prakash\Sources\Lal path Labs\Prakash_TCP\obj\Release\DeviceIntegration.Login.resources
+D:\prakash\Sources\Lal path Labs\Prakash_TCP\obj\Release\DeviceIntegration.Properties.Resources.resources
+D:\prakash\Sources\Lal path Labs\Prakash_TCP\obj\Release\BatchUpload.resources
+D:\prakash\Sources\Lal path Labs\Prakash_TCP\obj\Release\MIFSerialPort.resources
+D:\prakash\Sources\Lal path Labs\Prakash_TCP\obj\Release\DeviceIntegration_TCP.csproj.GenerateResource.Cache
+D:\prakash\Sources\Lal path Labs\Prakash_TCP\bin\Debug\Device Integration.exe
+D:\prakash\Sources\Lal path Labs\Prakash_TCP\bin\Debug\Device Integration.pdb
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Release\DeviceIntegration.A25_Bidirectional.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Release\DeviceIntegration.BatchUpload.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Release\DeviceIntegration.FrmHome1.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Release\DeviceIntegration.FrmHome.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Release\DeviceIntegration.FrmResultTypeDefinition.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Release\DeviceIntegration.FrmServiceCheck.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Release\MIFClient.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Release\MIFServer.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Release\MIFTCPServer.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Release\DeviceIntegration.VIDASPC_Bidirectional.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Release\DeviceIntegration.FrmComportSettings.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Release\DeviceIntegration.FrmDBConfig.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Release\DeviceIntegration.FrmOutPut.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Release\DeviceIntegration.FrmQueryData.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Release\DeviceIntegration.Login.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Release\DeviceIntegration.Properties.Resources.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Release\BatchUpload.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Release\MIFSerialPort.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Release\DeviceIntegration_TCP.csproj.GenerateResource.Cache
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\bin\Debug\Device Integration.exe.config
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\bin\Debug\Device Integration.exe
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\bin\Debug\Device Integration.pdb
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Release\DeviceIntegration_TCP.csproj.AssemblyReference.cache
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Release\DeviceIntegration_TCP.csproj.CoreCompileInputs.cache
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Release\DeviceIn.7CBD25B2.Up2Date
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Release\Device Integration.exe
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Release\Device Integration.pdb
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\bin\Debug\Device Integration.exe.config
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\bin\Debug\Device Integration.exe
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\bin\Debug\Device Integration.pdb
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Release\DeviceIntegration_TCP.csproj.AssemblyReference.cache
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Release\DeviceIntegration.A25_Bidirectional.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Release\DeviceIntegration.BatchUpload.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Release\DeviceIntegration.FrmHome1.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Release\DeviceIntegration.FrmHome.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Release\DeviceIntegration.FrmResultTypeDefinition.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Release\DeviceIntegration.FrmServiceCheck.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Release\MIFClient.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Release\MIFServer.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Release\MIFTCPServer.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Release\DeviceIntegration.VIDASPC_Bidirectional.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Release\DeviceIntegration.FrmComportSettings.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Release\DeviceIntegration.FrmDBConfig.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Release\DeviceIntegration.FrmOutPut.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Release\DeviceIntegration.FrmQueryData.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Release\DeviceIntegration.Login.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Release\DeviceIntegration.Properties.Resources.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Release\BatchUpload.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Release\MIFSerialPort.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Release\DeviceIntegration_TCP.csproj.GenerateResource.cache
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Release\DeviceIntegration_TCP.csproj.CoreCompileInputs.cache
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Release\DeviceIn.7CBD25B2.Up2Date
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Release\Device Integration.exe
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Release\Device Integration.pdb
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\bin\Debug\Device Integration.exe.config
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\bin\Debug\Device Integration.exe
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\bin\Debug\Device Integration.pdb
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Release\DeviceIntegration_TCP.csproj.AssemblyReference.cache
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Release\DeviceIntegration.A25_Bidirectional.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Release\DeviceIntegration.BatchUpload.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Release\DeviceIntegration.FrmHome1.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Release\DeviceIntegration.FrmHome.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Release\DeviceIntegration.FrmResultTypeDefinition.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Release\DeviceIntegration.FrmServiceCheck.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Release\MIFClient.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Release\MIFServer.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Release\MIFTCPServer.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Release\DeviceIntegration.VIDASPC_Bidirectional.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Release\DeviceIntegration.FrmComportSettings.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Release\DeviceIntegration.FrmDBConfig.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Release\DeviceIntegration.FrmOutPut.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Release\DeviceIntegration.FrmQueryData.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Release\DeviceIntegration.Login.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Release\DeviceIntegration.Properties.Resources.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Release\BatchUpload.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Release\MIFSerialPort.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Release\DeviceIntegration_TCP.csproj.GenerateResource.cache
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Release\DeviceIntegration_TCP.csproj.CoreCompileInputs.cache
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Release\DeviceIn.7CBD25B2.Up2Date
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Release\Device Integration.exe
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Release\Device Integration.pdb

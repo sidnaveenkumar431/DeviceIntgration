@@ -1,0 +1,106 @@
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Debug\ResolveAssemblyReference.cache
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Debug\DeviceIntegration.A25_Bidirectional.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Debug\DeviceIntegration.BatchUpload.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Debug\DeviceIntegration.FrmHome1.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Debug\DeviceIntegration.FrmHome.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Debug\DeviceIntegration.FrmResultTypeDefinition.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Debug\DeviceIntegration.FrmServiceCheck.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Debug\MIFServer.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Debug\MIFTCPServer.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Debug\DeviceIntegration.VIDASPC_Bidirectional.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Debug\DeviceIntegration.FrmComportSettings.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Debug\DeviceIntegration.FrmDBConfig.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Debug\DeviceIntegration.FrmOutPut.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Debug\DeviceIntegration.FrmQueryData.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Debug\DeviceIntegration.Login.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Debug\DeviceIntegration.Properties.Resources.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Debug\BatchUpload.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Debug\MIFSerialPort.resources
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Debug\DeviceIntegration_TCP.csproj.GenerateResource.Cache
+E:\AROKIASWAMY\Product\DeviceIntegration\bin\Debug\DeviceIntegration.exe.config
+E:\AROKIASWAMY\Product\DeviceIntegration\bin\Debug\DeviceIntegration.exe
+E:\AROKIASWAMY\Product\DeviceIntegration\bin\Debug\DeviceIntegration.pdb
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Debug\DeviceIntegration.exe
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Debug\DeviceIntegration.pdb
+E:\AROKIASWAMY\Product\DeviceIntegration\obj\Debug\MIFClient.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\bin\Debug\Device Integration.exe.config
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\bin\Debug\Device Integration.exe
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\bin\Debug\Device Integration.pdb
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Debug\DeviceIntegration_TCP.csproj.AssemblyReference.cache
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Debug\DeviceIntegration.A25_Bidirectional.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Debug\DeviceIntegration.BatchUpload.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Debug\DeviceIntegration.FrmHome1.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Debug\DeviceIntegration.FrmHome.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Debug\DeviceIntegration.FrmResultTypeDefinition.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Debug\DeviceIntegration.FrmServiceCheck.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Debug\MIFClient.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Debug\MIFServer.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Debug\MIFTCPServer.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Debug\DeviceIntegration.VIDASPC_Bidirectional.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Debug\DeviceIntegration.FrmComportSettings.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Debug\DeviceIntegration.FrmDBConfig.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Debug\DeviceIntegration.FrmOutPut.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Debug\DeviceIntegration.FrmQueryData.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Debug\DeviceIntegration.Login.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Debug\DeviceIntegration.Properties.Resources.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Debug\BatchUpload.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Debug\MIFSerialPort.resources
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Debug\DeviceIntegration_TCP.csproj.GenerateResource.cache
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Debug\DeviceIntegration_TCP.csproj.CoreCompileInputs.cache
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Debug\DeviceIn.7CBD25B2.Up2Date
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Debug\Device Integration.exe
+D:\prakash\Lal path Labs\New folder\New folder\Prakash_TCP\obj\Debug\Device Integration.pdb
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\bin\Debug\Device Integration.exe.config
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\bin\Debug\Device Integration.exe
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\bin\Debug\Device Integration.pdb
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Debug\DeviceIntegration_TCP.csproj.AssemblyReference.cache
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Debug\DeviceIntegration.A25_Bidirectional.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Debug\DeviceIntegration.BatchUpload.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Debug\DeviceIntegration.FrmHome1.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Debug\DeviceIntegration.FrmHome.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Debug\DeviceIntegration.FrmResultTypeDefinition.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Debug\DeviceIntegration.FrmServiceCheck.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Debug\MIFClient.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Debug\MIFServer.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Debug\MIFTCPServer.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Debug\DeviceIntegration.VIDASPC_Bidirectional.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Debug\DeviceIntegration.FrmComportSettings.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Debug\DeviceIntegration.FrmDBConfig.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Debug\DeviceIntegration.FrmOutPut.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Debug\DeviceIntegration.FrmQueryData.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Debug\DeviceIntegration.Login.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Debug\DeviceIntegration.Properties.Resources.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Debug\BatchUpload.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Debug\MIFSerialPort.resources
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Debug\DeviceIntegration_TCP.csproj.GenerateResource.cache
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Debug\DeviceIntegration_TCP.csproj.CoreCompileInputs.cache
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Debug\DeviceIn.7CBD25B2.Up2Date
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Debug\Device Integration.exe
+D:\prakash\Lal path Labs\Cobas listening application\Testing\Prakash_TCP\obj\Debug\Device Integration.pdb
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\bin\Debug\Device Integration.exe.config
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\bin\Debug\Device Integration.exe
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\bin\Debug\Device Integration.pdb
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Debug\DeviceIntegration_TCP.csproj.AssemblyReference.cache
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Debug\DeviceIntegration.A25_Bidirectional.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Debug\DeviceIntegration.BatchUpload.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Debug\DeviceIntegration.FrmHome1.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Debug\DeviceIntegration.FrmHome.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Debug\DeviceIntegration.FrmResultTypeDefinition.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Debug\DeviceIntegration.FrmServiceCheck.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Debug\MIFClient.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Debug\MIFServer.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Debug\MIFTCPServer.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Debug\DeviceIntegration.VIDASPC_Bidirectional.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Debug\DeviceIntegration.FrmComportSettings.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Debug\DeviceIntegration.FrmDBConfig.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Debug\DeviceIntegration.FrmOutPut.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Debug\DeviceIntegration.FrmQueryData.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Debug\DeviceIntegration.Login.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Debug\DeviceIntegration.Properties.Resources.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Debug\BatchUpload.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Debug\MIFSerialPort.resources
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Debug\DeviceIntegration_TCP.csproj.GenerateResource.cache
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Debug\DeviceIntegration_TCP.csproj.CoreCompileInputs.cache
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Debug\DeviceIn.7CBD25B2.Up2Date
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Debug\Device Integration.exe
+D:\prakash\Lal path Labs\Location Testing\Prakash_TCP\obj\Debug\Device Integration.pdb
